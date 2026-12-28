@@ -14,6 +14,9 @@
 
 name: Lint and Format
 
+permissions:
+  contents: read
+
 on:
   push:
     branches: ["main"]
